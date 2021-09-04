@@ -3,6 +3,7 @@
 `$TargetFolder = 'D:\HV_VMs'`
 
 # Local credentials
+
 `$Password = ConvertTo-SecureString -AsPlainText "Power123" -Force`
 `$LocalUser = "Administrator" `
 `$LC = New-Object System.Management.Automation.PSCredential($LocalUser, $Password)`
