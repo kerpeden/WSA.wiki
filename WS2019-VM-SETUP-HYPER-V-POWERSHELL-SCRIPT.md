@@ -15,7 +15,9 @@
 
 # VM Names
 `$VM1 = 'WSAA-M2-VM-DC'`
+
 `$VM2 = 'WSAA-M2-VM-S1'`
+
 `$VM3 = 'WSAA-M2-VM-S2'`
 
 `$VMNAME = @($VM1, $VM2, $VM3)`
