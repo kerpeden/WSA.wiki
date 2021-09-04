@@ -1,4 +1,7 @@
 `$SourceVHD = 'D:\HV_VMs\WS2019DE_template\Virtual Hard Disks\WS2019_template.vhdx'`
+
+***
+
 `$TargetFolder = 'D:\HV_VMs'`
 
 # Local credentials
