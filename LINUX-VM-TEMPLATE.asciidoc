@@ -3,6 +3,7 @@
 * Update your OS packages:
 
 `sudo apt-get update`
+
 `sudo apt-get upgrade -y`
 
 * Prevent cloudconfig from preserving the original hostname and reset the hostname:
