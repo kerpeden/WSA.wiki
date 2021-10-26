@@ -1,4 +1,4 @@
-# UBUNTU
+# UBUNTU SERVER 21.10
 
 * Update your OS packages:
 
