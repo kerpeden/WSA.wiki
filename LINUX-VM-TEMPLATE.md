@@ -24,8 +24,8 @@
 
 `sudo shutdown now`
 
-* Reset the machine-id:
+* Reset the Machine ID:
 
-sudo rm /etc/machine-id
+`sudo rm /etc/machine-id`
 
-sudo systemd-machine-id-setup
+`sudo systemd-machine-id-setup`
