@@ -9,7 +9,7 @@
 
 `sudo sed -i 's/preserve_hostname: false/preserve_hostname: true/g' /etc/cloud/cloud.cfg
 sudo truncate -s0 /etc/hostname
-sudo hostnamectl set-hostname localhost
+sudo hostnamectl set-hostname localhost`
 
 * Remove the current network configuration:
 
