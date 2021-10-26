@@ -23,3 +23,9 @@
 `cat /dev/null > ~/.bash_history && history -c`
 
 `sudo shutdown now`
+
+* Reset the machine-id:
+
+sudo rm /etc/machine-id
+
+sudo systemd-machine-id-setup
